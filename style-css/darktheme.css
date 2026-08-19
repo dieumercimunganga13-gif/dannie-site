@@ -1,0 +1,127 @@
+/* ==========================================
+   VARIABLES DE THÈME (MODE CLAIR PAR DÉFAUT)
+   ========================================== */
+:root {
+  --bg-color: #EFECE6;    /* Fond clair principal */
+  --card-bg: #FFFFFF;             /* Fond des cartes / blocs */
+  --text-color: #1A1A1A;          /* Texte principal */
+  --text-secondary: #555555;      /* Texte secondaire */
+  --accent-color: #fff700;        /* Jaune d'accentuation */
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   VARIABLES MODE SOMBRE
+   ========================================== */
+body.dark-mode {
+  --bg-color: #121212;            /* Fond sombre principal */
+  --card-bg: #1E1E1E;             /* Fond des cartes en mode sombre */
+  --text-color: #F0F0F0;          /* Texte clair */
+  --text-secondary: #B0B0B0;      /* Texte secondaire clair */
+  --shadow-color: rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================
+   APPLICATION GLOBALE
+   ========================================== */
+body {
+  background-color: var(--bg-color) !important;
+  color: var(--text-color);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Applique le fond sombre à TOUTES les sections de la page */
+body.dark-mode,
+body.dark-mode main.about-container,
+body.dark-mode .media-section,
+body.dark-mode .site-footer,
+body.dark-mode .quick-facts {
+  background-color: var(--bg-color) !important;
+  color: var(--text-color);
+}
+
+/* Blocs / Cartes en mode sombre */
+body.dark-mode .highlight-card, 
+body.dark-mode .fact-item {
+  background-color: var(--card-bg) !important;
+  box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+/* Mise à jour du SVG de la vague de séparation */
+body.dark-mode .vague-overlay svg path {
+  fill: var(--bg-color) !important;
+  transition: fill 0.4s ease;
+}
+
+/* ==========================================
+   AJUSTEMENTS DE TOUS LES TEXTES EN MODE SOMBRE
+   ========================================== */
+body.dark-mode .page-title,
+body.dark-mode .about-text-content h2,
+body.dark-mode .quick-facts h2,
+body.dark-mode .highlight-card h3,
+body.dark-mode .category-title,
+body.dark-mode .category-title h2,
+body.dark-mode .see-all,
+body.dark-mode .quote-box,
+body.dark-mode .fact-label,
+body.dark-mode .footer-brand .footer-logo,
+body.dark-mode .footer-nav ul li a,
+body.dark-mode .footer-socials a {
+  color: var(--text-color) !important;
+}
+
+/* Textes secondaires et paragraphes */
+body.dark-mode .about-text-content p,
+body.dark-mode .highlight-card p,
+body.dark-mode .fact-value,
+body.dark-mode .footer-tagline,
+body.dark-mode .footer-bottom p,
+body.dark-mode .description,
+body.dark-mode .subtitle {
+  color: var(--text-secondary) !important;
+}
+
+/* Effets au survol en mode sombre */
+body.dark-mode .see-all:hover,
+body.dark-mode .footer-nav ul li a:hover,
+body.dark-mode .footer-socials a:hover {
+  color: var(--accent-color) !important;
+}
+
+/* ==========================================
+   BOUTON FLOTTANT DÉPLAÇABLE
+   ========================================== */
+.theme-toggle-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #1A1A1A;
+  color: #fff700;
+  border: 2px solid #fff700;
+  font-size: 1.2rem;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  user-select: none;
+  touch-action: none;
+  transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle-btn:active {
+  cursor: grabbing;
+  transform: scale(0.95);
+}
+
+/* Style du bouton quand le mode sombre est actif */
+body.dark-mode .theme-toggle-btn {
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+  border-color: #1A1A1A;
+}

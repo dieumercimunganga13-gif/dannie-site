@@ -1,0 +1,109 @@
+/* Style des mentions Frontend Mentor */
+/* Footer Global */
+.site-footer {
+  background-color: #EFECE6; /* Couleur de fond beige/crème */
+  color: #333333;
+  padding: 50px 0 20px;
+  font-family: 'Montserrat', sans-serif;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.footer-container {
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Branding / Logo */
+.footer-brand .footer-logo {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  display: flex;
+  gap: 6px;
+}
+
+.footer-brand .logo-bold {
+  font-weight: 600;
+}
+
+.footer-brand .logo-light {
+  font-weight: 300;
+}
+
+.footer-tagline {
+  font-size: 0.85rem;
+  color: #777777;
+  margin-top: 6px;
+}
+
+/* Navigation */
+.footer-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav ul li a {
+  text-decoration: none;
+  color: #444444;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.footer-nav ul li a:hover {
+  color: #fff700; /* Touche dorée au survol */
+}
+
+/* Réseaux Sociaux */
+.footer-socials {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-socials a {
+  color: #333333;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #fff700;
+  transform: translateY(-3px);
+}
+
+/* Zone Copyright en bas */
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 0.8rem;
+  color: #888888;
+  margin: 0;
+}
+
+/* Responsive (Mobiles) */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-nav ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

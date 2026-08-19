@@ -1,0 +1,182 @@
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  display: grid;
+  /* 3 colonnes égales : Logo à gauche, Liens au centre, Réseaux à droite */
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 40px;
+  background: linear-gradient(
+    to bottom, 
+    #000000 0%, 
+    rgba(3, 3, 3, 0.642) 60%, 
+    rgba(255, 255, 255, 0) 100%
+  );
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 999;
+  box-sizing: border-box;
+}
+
+/* 1. LOGO À GAUCHE */
+nav a.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+  justify-self: start;
+  z-index: 1001;
+}
+
+nav a.logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+nav a.logo:hover {
+  color: #fff700;
+}
+
+/* 2. LIENS CENTRÉS SUR ORDINATEUR */
+nav ul.nav-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  justify-self: center;
+}
+
+nav ul.nav-links li {
+  display: inline-block;
+  margin: 0;
+}
+
+nav ul.nav-links li a {
+  position: relative;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+nav ul.nav-links li a:hover,
+nav ul.nav-links li a.active {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+nav ul.nav-links li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #fff700;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+nav ul.nav-links li a:hover::after,
+nav ul.nav-links li a.active::after {
+  width: 100%;
+}
+
+/* 3. ICÔNES RÉSEAUX SOCIAUX À DROITE */
+nav .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-self: end;
+}
+
+nav .social-icons a {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+nav .social-icons a:hover {
+  color: #fff700;
+  transform: translateY(-2px);
+}
+
+/* 4. HAMBURGER (MASQUÉ SUR ORDINATEUR) */
+nav #check,
+nav .nav-hamburger {
+  display: none;
+}
+
+/* ==========================================
+   5. MODE MOBILE (ÉCRANS < 768px)
+   ========================================== */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+
+  nav .nav-hamburger {
+    display: block;
+    font-size: 1.8rem;
+    color: #ffffff;
+    cursor: pointer;
+    z-index: 1002;
+  }
+
+  /* Panneau des liens sur mobile */
+  nav ul.nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    height: 100vh;
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    transition: right 0.4s ease;
+    z-index: 1000;
+  }
+
+  nav ul.nav-links li a {
+    font-size: 1.2rem;
+  }
+
+  /* Icônes dans le menu déroulant mobile */
+  nav .social-icons {
+    position: fixed;
+    top: 75%;
+    right: -100%;
+    width: 75%;
+    justify-content: center;
+    gap: 25px;
+    z-index: 1001;
+    transition: right 0.4s ease;
+  }
+
+  nav .social-icons a {
+    font-size: 1.4rem;
+  }
+
+  /* Ouverture du menu mobile lors du clic */
+  nav #check:checked ~ ul.nav-links,
+  nav #check:checked ~ .social-icons {
+    right: 0;
+  }
+}

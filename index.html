@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logo.jpeg">
+  
+  <title>Dannie Nkulu</title>
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style-css/body.css">
+  <link rel="stylesheet" href="style-css/navbar.css">
+  <link rel="stylesheet" href="style-css/footer.css">
+  <link rel="stylesheet" href="style-css/media.css">
+  <link rel="stylesheet" href="style-css/noneimage.css">
+  <link rel="stylesheet" href="style-css/about.css">
+  <link rel="stylesheet" href="style-css/darktheme.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <!-- 1. LOGO A GAUCHE -->
+    <a class="logo" href="index.html">
+      <h1 class="title">
+        <span class="title-bold">DANNIE</span>
+        <span class="title-bold">NKULU</span>
+      </h1>
+    </a>
+
+    <!-- BOUTON HAMBURGER MOBILE -->
+    <input type="checkbox" id="check">
+    <label for="check" class="nav-hamburger">☰</label>
+
+    <!-- 2. LIENS AU CENTRE -->
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Accueil</a></li>
+      <li><a href="#about-hero">À propos</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+    </ul>
+
+    <!-- 3. RESEAUX SOCIAUX A DROITE -->
+    <div class="social-icons">
+      <a href="https://www.instagram.com/danie_nkulu?utm_source=qr" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </nav>
+
+
+  <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer le thème">
+     <i class="fa-solid fa-moon"></i>
+   </button>
+  <!-- SECTION D'ACCUEIL / HERO -->
+  <header class="hero-section" id="home">
+    <div class="hero-content">
+      <p class="subtitle">Bienvenue dans l'univers de</p>
+      <h1 class="hero-title">DANNIE <span class="heart">♡</span></h1>
+      <div class="line"></div>
+      <p class="description">
+        Ici, je partage des morceaux de ma vie, mes passions,<br>
+        mes aventures et tout ce qui m'inspire.<br>
+        Installe-toi confortablement et découvre mon univers.
+      </p>
+      <a href="#galerie" class="btn-discover">DÉCOUVRIR MON UNIVERS &rarr;</a>
+    </div>
+
+    <!-- VAGUE SVG FLUIDE -->
+    <div class="vague-overlay">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,160 C320,300 420,0 720,160 C1020,320 1120,0 1440,160 L1440,320 L0,320 Z" fill="#EFECE6"></path>
+      </svg>
+    </div>
+  </header>
+
+  <!-- GALERIE ET VIDÉOS -->
+  <section class="media-section" id="galerie">
+    
+    <!-- GALERIE -->
+    <div class="category-header">
+      <div class="category-title">
+        <i class="fa-regular fa-camera"></i>
+        <h2>GALERIE</h2>
+        <span class="heart-icon">♡</span>
+      </div>
+      <a href="#" class="see-all" id="btn-see-all-galerie">VOIR TOUT &rarr;</a>
+    </div>
+
+    <div class="media-grid">
+      <div class="media-item"><img src="images/dannie-rose.jpeg" alt="Photo 1"></div>
+      <div class="media-item"><img src="images/dannie-jean-bleu.jpeg" alt="Photo 2"></div>
+      <div class="media-item"><img src="images/dannie-rose-palme.jpeg" alt="Photo 3"></div>
+      <div class="media-item"><img src="images/WhatsApp Image 2026-08-15 at 09.52.50.jpeg" alt="Photo 4"></div>
+
+      <div class="media-item extra-photo hidden"><img src="images/dannie-soleil (5).jpeg" alt="Photo 5"></div>
+      <div class="media-item extra-photo hidden"><img src="images/dannie-soleil (4).jpeg" alt="Photo 6"></div>
+      <div class="media-item extra-photo hidden"><img src="images/dannie-soleil (3).jpeg" alt="Photo 7"></div>
+      <div class="media-item extra-photo hidden"><img src="images/dannie-soleil (1).jpeg" alt="Photo 8"></div>
+      <div class="media-item extra-photo hidden"><img src="images/Dannie-soleil-brune.jpeg" alt="Photo 9"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-01-16 at 15.12.55 (2).jpeg" alt="Photo 10"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-01-16 at 15.12.55 (1).jpeg" alt="Photo 11"></div>
+      <div class="media-item extra-photo hidden"><img src="images/logo.jpeg" alt="Photo 12"></div>
+      <div class="media-item extra-photo hidden"><img src="images/fond-body.jpeg" alt="Photo 13"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.57.06 (1).jpeg" alt="Photo 14"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.53.10.jpeg" alt="Photo 15"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.57.07.jpeg" alt="Photo 16"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.57.06.jpeg" alt="Photo 17"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.57.05.jpeg" alt="Photo 18"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.52.43.jpeg" alt="Photo 19"></div>
+      <div class="media-item extra-photo hidden"><img src="images/WhatsApp Image 2026-08-15 at 09.52.42.jpeg" alt="Photo 20"></div>
+    </div>
+
+    <!-- VIDÉOS -->
+    <div class="category-header margin-top">
+      <div class="category-title">
+        <i class="fa-regular fa-camera"></i>
+        <h2>VIDÉOS</h2>
+        <span class="heart-icon">♡</span>
+      </div>
+      <a href="#" class="see-all" id="btn-see-all-videos">VOIR TOUT &rarr;</a>
+    </div>
+
+    <div class="media-grid">
+      <div class="media-item video-item">
+        <video poster="images/photo-white.jpeg" preload="metadata">
+          <source src="images/white-video.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item">
+        <video poster="images/dannie-rose-palme.jpeg" preload="metadata">
+          <source src="images/rose-video.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item">
+        <video poster="images/logo.jpeg" preload="metadata">
+          <source src="images/video-belge.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item">
+        <video poster="images/photo-rouge.jpeg" preload="metadata">
+          <source src="images/video-rouge.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/WhatsApp Image 2026-01-16 at 14.39.05.jpeg" preload="metadata"><source src="videos/video5.mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/WhatsApp Image 2026-08-15 at 09.48.42.jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-08-15 at 09.57.05.mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/WhatsApp Image 2026-08-15 at 09.52.38.jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-08-15 at 13.44.23.mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/photo8.jpeg" preload="metadata"><source src="images/dannie-soleil (2).mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/photo9.jpeg" preload="metadata"><source src="images/dannie-soleil (3).jpeg" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/brune.jpeg" preload="metadata"><source src="images/dannie-soleil (1).mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/photo11.jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-01-16 at 15.12.53 (1).mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/Dannie-soleil-brune.jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-01-16 at 14.39.06 (1).mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/WhatsApp Image 2026-01-16 at 15.12.55 (1).jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-08-15 at 13.44.20.mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+      <div class="media-item video-item extra-video hidden">
+        <video poster="images/photo14.jpeg" preload="metadata"><source src="images/WhatsApp Video 2026-01-16 at 14.39.06 (2).mp4" type="video/mp4"></video>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="about-container">
+    <header class="about-header">
+      <p class="subtitle">Enchantée,</p>
+      <h1 class="page-title">MOI C'EST DANNIE <span class="heart">♡</span></h1>
+      <div class="line-center"></div>
+    </header>
+
+    <section class="about-hero" id="about-hero">
+      <div class="about-image-wrapper">
+        <img src="images/dannie-rose.jpeg" alt="Dannie Nkulu portrait">
+      </div>
+      <div class="about-text-content">
+        <h2>Une passionnée de création & de belles choses</h2>
+        <p>
+          Une passionnée de création & de belles choses ✨
+
+         Bienvenue dans mon petit univers ! Je m’appelle Daniella Nkulu, mais on me connaît aussi sous le nom de Dannie. ❤️
+
+         J’aime la mode, la beauté, les jolies choses et surtout tout ce qui permet de laisser parler sa créativité. À travers mes photos, mes vidéos et mes contenus, j’aime partager un peu de mon quotidien, mes inspirations, mes coups de cœur, mes looks et ces petits détails qui rendent la vie encore plus belle.
+
+          Ce site est un espace qui me ressemble : simple, féminin, créatif et authentique. Un endroit où je peux rassembler ce que j’aime, partager mes idées et créer un univers dans lequel chacun peut se sentir bien.
+
+          Je suis encore au début de mon aventure, et j’ai envie de grandir, d’apprendre, de créer davantage et de vous emmener avec moi dans cette évolution. Parce que pour moi, créer du contenu, ce n’est pas seulement publier de belles images : c’est aussi raconter une histoire, transmettre une émotion et partager une partie de soi.
+
+        </p>
+        <div class="quote-box">
+          <p>« Créer, c'est partager ce qu'on a dans le cœur. »</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-highlights">
+      <div class="highlight-card">
+        <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <h3>CREATIVITÉ</h3>
+        <p>Inspirée par la mode, l'esthétique minimaliste et l'art visuel au quotidien.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+        <h3>PASSION</h3>
+        <p>Capturer l'instant présent à travers la photographie et des vidéos courtes.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+        <h3>PARTAGE</h3>
+        <p>Échanger avec ma communauté et construire des liens authentiques.</p>
+      </div>
+    </section>
+
+    <section class="quick-facts">
+      <h2>En quelques mots...</h2>
+      <div class="facts-grid">
+        <div class="fact-item">
+          <span class="fact-label">Style visuel :</span>
+          <span class="fact-value">Doux, pastel, épuré</span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label">Réseau préféré :</span>
+          <span class="fact-value">Instagram & TikTok</span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label">Une obsession :</span>
+          <span class="fact-value">Les couchers de soleil 🌅</span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label">Mon mood :</span>
+          <span class="fact-value">Toujours positive ✨</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+           <h1 class="title">
+             <span class="title-bold">DANNIE</span>
+             <span class="title-bold">NKULU</span>
+           </h1>
+        </a>
+        <p class="footer-tagline">Créatrice de contenu sur instagram et tiktok</p>
+      </div>
+
+      <div class="footer-nav">
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about-hero">À propos</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/danie_nkulu?utm_source=qr" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Dannie Nkulu. Tous droits réservés.</p>
+      <p>Dev by Dieumerci munganga</p>
+    </div>
+  </footer>
+
+  <script src="code.js/code.js"></script>
+    <script src="code.js/darcktheme.js"></script>
+</body>
+</html>

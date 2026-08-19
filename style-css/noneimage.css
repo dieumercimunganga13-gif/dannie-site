@@ -1,0 +1,21 @@
+.extra-photo.hidden,
+.extra-video.hidden {
+  display: none !important;
+}
+
+/* Animation d'apparition lors du clic */
+.extra-photo,
+.extra-video {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
